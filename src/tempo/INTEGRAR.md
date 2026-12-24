@@ -27,9 +27,9 @@ Sem cidades salvas, o Tempo começa com a cidade do widget Clima (`~/.config/mac
 `clima_local`). O provedor e os códigos de condição são os mesmos do widget. Proposta futura (não feita): o
 clique no widget Clima abrir `macbook-tempo`.
 
-## 3. Dock e Colheita (fora desta pasta; não editei)
+## 3. Dock e Apps (fora desta pasta; não editei)
 
-No Mac o Tempo não fica na Dock. Proposta: só na Colheita, `macos/launchpad.py`, lista `PRIMEIRA`:
+No Mac o Tempo não fica na Dock. Proposta: só nos Apps, `macos/launchpad.py`, lista `PRIMEIRA`:
 `'macbook-tempo.desktop'` depois de `'macbook-relogio.desktop'`.
 
 ## 4. Testes (85-testes.sh)
