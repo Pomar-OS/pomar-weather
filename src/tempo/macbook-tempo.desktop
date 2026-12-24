@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Tempo
+Name[en]=Weather
+GenericName=Previsão do tempo
+Comment=Tempo agora, 24 horas e 10 dias das cidades que você escolher
+Exec=macbook-tempo
+Icon=macbook-tempo
+Terminal=false
+Categories=Utility;Qt;
+Keywords=tempo;weather;clima;previsão;chuva;temperatura;
+StartupWMClass=macbook-tempo
+StartupNotify=true

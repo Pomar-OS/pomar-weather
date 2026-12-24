@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Tempo: céu azul com sol e nuvem (desenho próprio do Pomar OS) -->
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7fd4"/><stop offset="1" stop-color="#79b8ec"/></linearGradient>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-opacity="0.25"/></filter>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#f)" filter="url(#s)"/>
+  <circle cx="52" cy="50" r="18" fill="#FFD60A"/>
+  <path d="M40 92 h46 a15 15 0 0 0 0 -30 a20 20 0 0 0 -37 5 a13 13 0 0 0 -9 25 z" fill="#ffffff"/>
+</svg>
